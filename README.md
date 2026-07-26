@@ -3,6 +3,8 @@
 Immutable `${path.to.value}` references across a merged configuration object.
 
 ```ts
+import { interpolateConfig } from "@lucid-softworks/config-interpolate";
+
 interpolateConfig({
   host: "localhost",
   origin: "https://${host}:${port}",
