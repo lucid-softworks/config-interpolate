@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/config-interpolate",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Immutable configuration reference interpolation with cycle detection.",
   "keywords": [
     "config",
